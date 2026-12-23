@@ -11,6 +11,12 @@ Flask та PostgreSQL.
 - Docker
 - Docker Compose
 
+## Result
+
+<img width="193" height="29" alt="Знімок екрана 2026-12-23 135606" src="https://github.com/user-attachments/assets/c8de2bf7-084a-406a-ba96-a665cf512686" />
+<img width="161" height="29" alt="Знімок екрана 2026-12-23 135559" src="https://github.com/user-attachments/assets/cf85f57c-ddfb-457f-88db-88fc22ec3cb5" />
+
+
 ## Project structure
 
 ```text
@@ -23,8 +29,3 @@ Docker-Practice/
 ├── .env.example
 ├── .gitignore
 └── README.md
-
-
-Result:
-<img width="193" height="29" alt="Знімок екрана 2026-12-23 135606" src="https://github.com/user-attachments/assets/4d847add-9e9a-41ea-af8f-cae70cc403a7" />
-<img width="161" height="29" alt="Знімок екрана 2026-12-23 135559" src="https://github.com/user-attachments/assets/7dc87637-d86d-485b-8c87-e47300be5e4a" />
