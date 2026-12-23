@@ -1,0 +1,23 @@
+services:
+
+  gateway:
+    build: ./gateway
+    container_name: api_gateway
+    ports:
+      - "8080:80"
+    depends_on:
+      - service-a
+    networks:
+      - gateway-network
+
+  service-a:
+    build: ./service-a
+    container_name: microservice_a
+    expose:
+      - "5000"
+    networks:
+      - gateway-network
+
+networks:
+  gateway-network:
+    driver: bridge
